@@ -119,7 +119,7 @@ export default function Portfolio() {
   const projects: Project[] = [
     {
       id: 1,
-      title: "AI-powered Nudge Coach | Microlearning Platform (Worxogo)",
+      title: "AI-powered Nudge Coach | Microlearning Platform",
       description: "AI-Powered Workforce Performance & Learning Platform that helps companies improve employee performance through personalized learning, performance tracking, KPIs, feedback, notifications, and analytics. I worked on the backend using Python and Django, developing and optimizing REST APIs for employee dashboards, Microability learning activities, activity submissions, leaderboards, historical performance, team tracking, KPI management, and notifications. I also built backend functionality for a Product Updates module with release-note management, image uploads, user-view tracking, and searchable updates. collaborated with frontend and PHP developers to integrate these modules into the main platform. I also contributed to admin functionality, security, scalability, and client-specific customization.",
       technologies: [
         "Python",
